@@ -1,10 +1,6 @@
-# Node.js
-node_modules/
-
 # Python
 __pycache__/
 *.pyc
-env/
 venv/
 IRA_env/
 
