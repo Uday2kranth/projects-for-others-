@@ -1,0 +1,16 @@
+# Node.js
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+env/
+venv/
+IRA_env/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
